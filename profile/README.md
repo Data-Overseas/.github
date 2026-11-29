@@ -15,22 +15,6 @@ Nosso trabalho é orientado por impacto socioambiental real, alinhado aos ODS 9,
 
 ---
 
-### O que construímos
-
-**Monitoramento ambiental com visão computacional** 
-Detecção automatizada de resíduos sólidos, manchas de hidrocarbonetos e anomalias na lâmina d'água em canais de navegação, com alertas georreferenciados em tempo real e esteira contínua de MLOps.
-
-**Previsão de nevoeiro e visibilidade portuária** 
-Modelo preditivo micrometeorológico para apoio à manobra e segurança da navegação no Porto de Santos, desenvolvido em parceria com o IPT/USP.
-
-**Simulador de negócios para educação** 
-Plataforma de aprendizado experiencial voltada ao ensino superior, que coloca estudantes em cenários reais de gestão empresarial.
-
-**Detecção de resíduos industriais** 
-Sistema de rastreamento e logística reversa desenvolvido a partir de demanda real da indústria.
-
----
-
 ### Reconhecimentos
 
 - Vencedora do **ESG Challenge 2024**, Autoridade Portuária de Santos
@@ -40,12 +24,6 @@ Sistema de rastreamento e logística reversa desenvolvido a partir de demanda re
 - Signatária do **Manifesto ESG do Porto de Santos** (aprovada por unanimidade)
 - Destaque nos programas **Sebrae Start.IA** · **Start.DeepTech** · **Start.Mercado**
 - **Selo Ouro** Sebrae for Startups
-
----
-
-### Time
-
-A empresa é liderada por **Flávia Escorcio** (Diretora de Projetos e Sócia-Administradora), **Gabriel Silva** (Diretor de Tecnologia) e **Dr. Renato Marcio** (Diretor de Operações). A equipe reúne desenvolvedores, cientistas de dados, gestores e pesquisadores, incluindo um Doutor em Engenharia de Produção.
 
 ---
 
